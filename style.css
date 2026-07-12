@@ -1,0 +1,1368 @@
+/* =======================================
+   LOVE QUANTUM V10
+   STYLE.CSS - PART 1
+======================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+        135deg,
+        #ffd6e8,
+        #ffe8f2,
+        #fff5fa,
+        #ffe3ef
+    );
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+}
+
+/* ===========================
+   Animated Background
+=========================== */
+
+.background{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:
+    radial-gradient(circle at 20% 20%,rgba(255,255,255,.4),transparent 20%),
+    radial-gradient(circle at 80% 30%,rgba(255,182,193,.4),transparent 25%),
+    radial-gradient(circle at 40% 80%,rgba(255,255,255,.3),transparent 20%);
+
+    animation:bgMove 12s linear infinite;
+
+    z-index:-2;
+
+}
+
+@keyframes bgMove{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ===========================
+   Main Card
+=========================== */
+
+.container{
+
+    width:90%;
+
+    max-width:700px;
+
+    min-height:650px;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    border-radius:30px;
+
+    padding:45px;
+
+    text-align:center;
+
+    box-shadow:
+
+    0 20px 60px rgba(0,0,0,.15);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* ===========================
+   Screens
+=========================== */
+
+.screen{
+
+    display:none;
+
+    animation:fade .7s ease;
+
+}
+
+.screen.active{
+
+    display:block;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   Emoji
+=========================== */
+
+.emoji{
+
+    font-size:70px;
+
+    margin-bottom:20px;
+
+    animation:bounce 2.5s infinite;
+
+}
+
+@keyframes bounce{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   Text
+=========================== */
+
+h1{
+
+    color:#ff4f8b;
+
+    margin-bottom:18px;
+
+    font-size:34px;
+
+}
+
+p{
+
+    color:#555;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+button{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    background:#ff5d93;
+
+    color:white;
+
+    transition:.35s;
+
+    margin:8px;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(255,93,147,.35);
+
+}
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+/* ===========================
+   Achievement Box
+=========================== */
+
+.achievement{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    margin:25px auto;
+
+    width:90%;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    font-weight:600;
+
+    color:#ff5d93;
+
+}
+
+/* =======================================
+   LOVE QUANTUM V10
+   STYLE.CSS - PART 2
+======================================= */
+
+/* ===========================
+   HEART GAME
+=========================== */
+
+#heartGame{
+
+    position:relative;
+
+    width:100%;
+
+    height:300px;
+
+    margin-top:20px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.25);
+
+    overflow:hidden;
+
+}
+
+.heart{
+
+    position:absolute;
+
+    font-size:35px;
+
+    cursor:pointer;
+
+    animation:heartFloat 4s infinite alternate ease-in-out;
+
+    user-select:none;
+
+}
+
+@keyframes heartFloat{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-180px);
+
+    }
+
+}
+
+#heartCounter{
+
+    margin-top:25px;
+
+    font-weight:600;
+
+    color:#ff4f8b;
+
+}
+
+/* ===========================
+   BALLOON GAME
+=========================== */
+
+#balloonGame{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+.balloon{
+
+    font-size:55px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    animation:balloonMove 2s infinite alternate;
+
+}
+
+.balloon:hover{
+
+    transform:scale(1.15);
+
+}
+
+@keyframes balloonMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+#balloonCounter{
+
+    margin-top:20px;
+
+    color:#ff4f8b;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   GIFT BOXES
+=========================== */
+
+.giftArea{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin-top:25px;
+
+}
+
+.gift{
+
+    font-size:55px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:18px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.gift:hover{
+
+    transform:rotate(-8deg) scale(1.1);
+
+}
+
+#giftResult{
+
+    margin-top:25px;
+
+    color:#ff4f8b;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   LETTER
+=========================== */
+
+.letter{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    text-align:left;
+
+    animation:letterOpen .8s ease;
+
+}
+
+@keyframes letterOpen{
+
+    from{
+
+        transform:scale(.7);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+.letter h2{
+
+    color:#ff4f8b;
+
+    margin-bottom:15px;
+
+}
+
+.letter p{
+
+    font-size:17px;
+
+    color:#555;
+
+}
+
+/* ===========================
+   CAT GAME
+=========================== */
+
+.catGame{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:18px;
+
+    margin-top:25px;
+
+}
+
+.catBox{
+
+    height:90px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:white;
+
+    font-size:38px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.catBox:hover{
+
+    transform:scale(1.05);
+
+}
+
+#catResult{
+
+    margin-top:20px;
+
+    color:#ff4f8b;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   PUZZLE
+=========================== */
+
+.puzzle{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,100px);
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin:25px auto;
+
+}
+
+.piece{
+
+    width:100px;
+
+    height:100px;
+
+    border-radius:20px;
+
+    background:white;
+
+    color:#ff4f8b;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+}
+
+#puzzleResult{
+
+    margin-top:18px;
+
+    color:#ff4f8b;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   SPIN BUTTON
+=========================== */
+
+#spinBtn{
+
+    animation:spinGlow 2s infinite;
+
+}
+
+@keyframes spinGlow{
+
+    0%{
+
+        box-shadow:0 0 0 rgba(255,93,147,0);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 25px rgba(255,93,147,.5);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 rgba(255,93,147,0);
+
+    }
+
+}
+
+#spinResult{
+
+    margin-top:25px;
+
+    color:#ff4f8b;
+
+    font-weight:600;
+
+}
+
+/* =======================================
+   LOVE QUANTUM V10
+   STYLE.CSS - PART 3
+======================================= */
+
+
+/* ===========================
+   FLOATING PARTICLES
+=========================== */
+
+.particles{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+.particles::before{
+
+    content:"✨ 💖 🌸 ✨ 💕 ⭐ 💖 🌸";
+
+    position:absolute;
+
+    width:100%;
+
+    text-align:center;
+
+    font-size:28px;
+
+    opacity:.18;
+
+    animation:particleMove 18s linear infinite;
+
+}
+
+@keyframes particleMove{
+
+    0%{
+
+        transform:translateY(100vh);
+
+    }
+
+    100%{
+
+        transform:translateY(-120vh);
+
+    }
+
+}
+
+
+/* ===========================
+   FADE EFFECTS
+=========================== */
+
+.fadeIn{
+
+    animation:fadeIn .8s ease;
+
+}
+
+.fadeOut{
+
+    animation:fadeOut .6s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeOut{
+
+    from{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ===========================
+   CELEBRATION
+=========================== */
+
+.celebration{
+
+    animation:celebrate 1s infinite alternate;
+
+}
+
+@keyframes celebrate{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+
+/* ===========================
+   ENDING HEART
+=========================== */
+
+.endingHeart{
+
+    font-size:90px;
+
+    animation:heartBeat 1.2s infinite;
+
+}
+
+@keyframes heartBeat{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    30%{
+
+        transform:scale(1.2);
+
+    }
+
+    60%{
+
+        transform:scale(.95);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+/* ===========================
+   GLASS CARDS
+=========================== */
+
+.glass{
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    border-radius:20px;
+
+}
+
+
+/* ===========================
+   HOVER EFFECTS
+=========================== */
+
+button:hover{
+
+    filter:brightness(1.05);
+
+}
+
+button:active{
+
+    transform:scale(.95);
+
+}
+
+.heart:hover,
+.balloon:hover,
+.gift:hover{
+
+    transform:scale(1.2);
+
+}
+
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff79a8;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ffeaf2;
+
+}
+
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .container{
+
+        width:95%;
+
+        min-height:90vh;
+
+        padding:25px;
+
+    }
+
+    h1{
+
+        font-size:28px;
+
+    }
+
+    p{
+
+        font-size:16px;
+
+    }
+
+    .emoji{
+
+        font-size:55px;
+
+    }
+
+    button{
+
+        width:100%;
+
+        margin:8px 0;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+    }
+
+    .giftArea{
+
+        flex-wrap:wrap;
+
+    }
+
+    .catGame{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+    h1{
+
+        font-size:24px;
+
+    }
+
+    p{
+
+        font-size:15px;
+
+    }
+
+    .emoji{
+
+        font-size:45px;
+
+    }
+
+    .container{
+
+        padding:18px;
+
+    }
+
+}
+
+/* =======================================
+   LOVE QUANTUM V10
+   STYLE.CSS - PART 4 (FINAL)
+======================================= */
+
+/* ===========================
+   LOADING SPINNER
+=========================== */
+
+.loader{
+
+    width:70px;
+
+    height:70px;
+
+    margin:30px auto;
+
+    border:8px solid rgba(255,255,255,.5);
+
+    border-top:8px solid #ff4f8b;
+
+    border-radius:50%;
+
+    animation:loading 1s linear infinite;
+
+}
+
+@keyframes loading{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+/* ===========================
+   POPUP
+=========================== */
+
+.popup{
+
+    position:fixed;
+
+    top:30px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    background:white;
+
+    color:#ff4f8b;
+
+    padding:18px 28px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    font-weight:600;
+
+    z-index:9999;
+
+    animation:popupShow .5s ease;
+
+}
+
+@keyframes popupShow{
+
+    from{
+
+        opacity:0;
+
+        transform:translate(-50%,-30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translate(-50%,0);
+
+    }
+
+}
+
+
+/* ===========================
+   CONFETTI
+=========================== */
+
+.confetti{
+
+    position:fixed;
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    pointer-events:none;
+
+    animation:confettiFall 4s linear forwards;
+
+}
+
+@keyframes confettiFall{
+
+    from{
+
+        transform:translateY(-20px) rotate(0deg);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(110vh) rotate(720deg);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ===========================
+   HEART BURST
+=========================== */
+
+.burstHeart{
+
+    position:fixed;
+
+    font-size:30px;
+
+    pointer-events:none;
+
+    animation:burst 2s ease forwards;
+
+}
+
+@keyframes burst{
+
+    from{
+
+        transform:scale(.3);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-180px) scale(2);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ===========================
+   SECRET CAT
+=========================== */
+
+.secretCat{
+
+    position:fixed;
+
+    bottom:20px;
+
+    right:-120px;
+
+    font-size:70px;
+
+    cursor:pointer;
+
+    transition:1s;
+
+    z-index:500;
+
+}
+
+.secretCat.show{
+
+    right:20px;
+
+}
+
+
+/* ===========================
+   SECRET MESSAGE
+=========================== */
+
+.secretMessage{
+
+    position:fixed;
+
+    bottom:110px;
+
+    right:20px;
+
+    background:white;
+
+    color:#ff4f8b;
+
+    padding:15px 20px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    animation:fadeIn .5s;
+
+}
+
+
+/* ===========================
+   SPARKLES
+=========================== */
+
+.sparkle{
+
+    position:fixed;
+
+    font-size:22px;
+
+    pointer-events:none;
+
+    animation:sparkleAnim 1.2s linear forwards;
+
+}
+
+@keyframes sparkleAnim{
+
+    from{
+
+        opacity:1;
+
+        transform:scale(.5);
+
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:translateY(-60px) scale(1.8);
+
+    }
+
+}
+
+
+/* ===========================
+   PLAY AGAIN BUTTON
+=========================== */
+
+#restartBtn{
+
+    background:linear-gradient(135deg,#ff5d93,#ff88b3);
+
+}
+
+#restartBtn:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+/* ===========================
+   NO BUTTON
+=========================== */
+
+#noBtn{
+
+    background:#888;
+
+}
+
+#noBtn:hover{
+
+    background:#666;
+
+}
+
+
+/* ===========================
+   YES BUTTON
+=========================== */
+
+#yesBtn{
+
+    background:#ff4f8b;
+
+}
+
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer{
+
+    margin-top:30px;
+
+    color:#999;
+
+    font-size:14px;
+
+}
+
+
+/* ===========================
+   FINAL GLOW
+=========================== */
+
+.glow{
+
+    animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+    from{
+
+        text-shadow:0 0 5px #ff9fc2;
+
+    }
+
+    to{
+
+        text-shadow:
+
+        0 0 10px #ff5d93,
+
+        0 0 20px #ff5d93,
+
+        0 0 35px #ff5d93;
+
+    }
+
+}

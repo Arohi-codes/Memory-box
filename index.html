@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Quantum ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <!-- ========================= -->
+    <!-- SCREEN 1 -->
+    <!-- ========================= -->
+
+    <section class="screen active" id="screen1">
+
+        <div class="emoji">💌</div>
+
+        <h1>Someone has a little surprise for you...</h1>
+
+        <p>
+            Just one request...
+            <br>
+            Please don't close this until the end.
+        </p>
+
+        <button id="startBtn">
+            Open Surprise ❤️
+        </button>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 2 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen2">
+
+        <div class="emoji">🐱</div>
+
+        <h1>Hello!!</h1>
+
+        <p>
+
+            Before we continue...
+
+            <br><br>
+
+            Can you promise me
+
+            you'll complete this little journey?
+
+            🥺
+
+        </p>
+
+        <div class="buttons">
+
+            <button id="promiseBtn">
+                I Promise ❤️
+            </button>
+
+            <button id="maybeBtn">
+                Maybe 🤭
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 3 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen3">
+
+        <div class="emoji">🎁</div>
+
+        <h1>Your First Surprise</h1>
+
+        <p>
+
+            Tap the gift box.
+
+            <br><br>
+
+            Let's see what's inside...
+
+        </p>
+
+        <button id="giftBtn">
+
+            🎁 Open Gift
+
+        </button>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 4 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen4">
+
+        <div class="emoji">🏆</div>
+
+        <h1>Achievement Unlocked!</h1>
+
+        <div class="achievement">
+
+            ✨ +100 Happiness
+
+            <br>
+
+            ❤️ +50 Luck
+
+            <br>
+
+            🌸 +999 Cuteness
+
+        </div>
+
+        <p>
+
+            Congratulations!
+
+            <br>
+
+            This is only the beginning...
+
+        </p>
+
+        <button id="continue1">
+
+            Continue →
+
+        </button>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 5 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen5">
+
+        <div class="emoji">❤️</div>
+
+        <h1>Mini Game #1</h1>
+
+        <p>
+
+            Catch all five hearts.
+
+        </p>
+
+        <div id="heartGame">
+
+            <div class="heart">❤️</div>
+
+            <div class="heart">❤️</div>
+
+            <div class="heart">❤️</div>
+
+            <div class="heart">❤️</div>
+
+            <div class="heart">❤️</div>
+
+        </div>
+
+        <p id="heartCounter">
+
+            Hearts Collected : 0 / 5
+
+        </p>
+
+    </section>
+
+        <!-- ========================= -->
+    <!-- SCREEN 6 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen6">
+
+        <div class="emoji">🎈</div>
+
+        <h1>Mini Game #2</h1>
+
+        <p>
+
+            Pop all five balloons!
+
+        </p>
+
+        <div id="balloonGame">
+
+            <div class="balloon">🎈</div>
+
+            <div class="balloon">🎈</div>
+
+            <div class="balloon">🎈</div>
+
+            <div class="balloon">🎈</div>
+
+            <div class="balloon">🎈</div>
+
+        </div>
+
+        <p id="balloonCounter">
+
+            Balloons Popped : 0 / 5
+
+        </p>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 7 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen7">
+
+        <div class="emoji">🎉</div>
+
+        <h1>Great Job!</h1>
+
+        <p>
+
+            You completed another challenge.
+
+            <br><br>
+
+            Here's your reward...
+
+        </p>
+
+        <div class="achievement">
+
+            🏆 Balloon Master
+
+            <br>
+
+            +200 Happiness
+
+            <br>
+
+            ⭐ Bonus Smile
+
+        </div>
+
+        <button id="continue2">
+
+            Continue →
+
+        </button>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 8 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen8">
+
+        <div class="emoji">🎁</div>
+
+        <h1>Lucky Gift</h1>
+
+        <p>
+
+            Only ONE gift contains a surprise.
+
+            <br><br>
+
+            Choose wisely!
+
+        </p>
+
+        <div class="giftArea">
+
+            <button class="gift">🎁</button>
+
+            <button class="gift">🎀</button>
+
+            <button class="gift">📦</button>
+
+        </div>
+
+        <p id="giftResult"></p>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 9 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen9">
+
+        <div class="emoji">📩</div>
+
+        <h1>A Letter For You</h1>
+
+        <p>
+
+            Someone wrote
+
+            a tiny message.
+
+        </p>
+
+        <button id="letterBtn">
+
+            Open Letter 💌
+
+        </button>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 10 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen10">
+
+        <div class="emoji">📜</div>
+
+        <div class="letter">
+
+            <h2>Dear my pookieee ❤️</h2>
+
+            <p>
+
+                Thank you for spending
+
+                these few minutes here.
+
+                <br><br>
+
+                I hope you're smiling.
+
+                <br><br>
+
+                Because someone
+
+                made this
+
+                just for you.
+
+                ❤️
+
+            </p>
+
+        </div>
+
+        <button id="continue3">
+
+            Continue →
+
+        </button>
+
+    </section>
+
+        <!-- ========================= -->
+    <!-- SCREEN 11 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen11">
+
+        <div class="emoji">🐱</div>
+
+        <h1>Mini Game #3</h1>
+
+        <p>
+
+            Find the hidden cat!
+
+            <br><br>
+
+            One of these boxes is hiding a sleepy cat.
+
+        </p>
+
+        <div class="catGame">
+
+            <button class="catBox">📦</button>
+            <button class="catBox">📦</button>
+            <button class="catBox">📦</button>
+            <button class="catBox">📦</button>
+            <button class="catBox">📦</button>
+            <button class="catBox">📦</button>
+
+        </div>
+
+        <p id="catResult"></p>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 12 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen12">
+
+        <div class="emoji">🎡</div>
+
+        <h1>Lucky Wheel</h1>
+
+        <p>
+
+            Spin the wheel and receive a cute reward!
+
+        </p>
+
+        <button id="spinBtn">
+
+            🎡 Spin
+
+        </button>
+
+        <p id="spinResult"></p>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 13 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen13">
+
+        <div class="emoji">🧩</div>
+
+        <h1>Mini Puzzle</h1>
+
+        <p>
+
+            Arrange the numbers
+
+            from 1 to 4.
+
+        </p>
+
+        <div class="puzzle">
+
+            <button class="piece">2</button>
+            <button class="piece">4</button>
+            <button class="piece">1</button>
+            <button class="piece">3</button>
+
+        </div>
+
+        <button id="checkPuzzle">
+
+            Check Answer
+
+        </button>
+
+        <p id="puzzleResult"></p>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 14 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen14">
+
+        <div class="emoji">⭐</div>
+
+        <h1>Achievement Gallery</h1>
+
+        <div class="achievement">
+
+            🏆 Heart Hunter
+
+            <br><br>
+
+            🎈 Balloon Master
+
+            <br><br>
+
+            🐱 Cat Finder
+
+            <br><br>
+
+            ⭐ Lucky Player
+
+        </div>
+
+        <button id="continue4">
+
+            Continue →
+
+        </button>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 15 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen15">
+
+        <div class="emoji">✨</div>
+
+        <h1>Almost There...</h1>
+
+        <p>
+
+            Thank you for making it this far.
+
+            <br><br>
+
+            The biggest surprise
+
+            is waiting just ahead.
+
+            ❤️
+
+        </p>
+
+        <button id="continue5">
+
+            I'm Ready 💖
+
+        </button>
+
+    </section>
+
+        <!-- ========================= -->
+    <!-- SCREEN 16 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen16">
+
+        <div class="emoji">🌸</div>
+
+        <h1>One Last Thing...</h1>
+
+        <p>
+
+            Before this journey ends...
+
+            I have something to ask.
+
+            🥺
+
+        </p>
+
+        <button id="questionBtn">
+
+            Ask Me ❤️
+
+        </button>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 17 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen17">
+
+        <div class="emoji">💖</div>
+
+        <h1>Do You Love Me?</h1>
+
+        <p>
+
+            Please answer honestly...
+
+        </p>
+
+        <div class="buttons">
+
+            <button id="yesBtn">
+
+                💖 Yes
+
+            </button>
+
+            <button id="noBtn">
+
+                🤍 No
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 18 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen18">
+
+        <div class="emoji">🎉</div>
+
+        <h1>YAYYYYY!!</h1>
+
+        <p>
+
+            You just unlocked...
+
+            <br><br>
+
+            ❤️ Unlimited Smiles
+
+            <br>
+
+            💕 Infinite Happiness
+
+            <br>
+
+            🌸 Forever Memories
+
+        </p>
+
+        <button id="celebrateBtn">
+
+            Celebrate 🎊
+
+        </button>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 19 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen19">
+
+        <div class="emoji">💌</div>
+
+        <h1>Thank You ❤️</h1>
+
+        <p>
+
+            Maybe this was just
+
+            a tiny website...
+
+            <br><br>
+
+            But every click,
+
+            every animation,
+
+            every little game,
+
+            was made just for you.
+
+            🥹
+
+        </p>
+
+        <button id="finishBtn">
+
+            One Final Surprise ✨
+
+        </button>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 20 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen20">
+
+        <div class="emoji endingHeart">❤️</div>
+
+        <h1>Made With Love</h1>
+
+        <p>
+
+            Thank you
+
+            for completing
+
+            this little journey.
+
+            <br><br>
+
+            I hope it made
+
+            you smile.
+
+            ❤️
+
+            <br><br>
+
+            <strong>Love Quantum</strong>
+
+        </p>
+
+        <button id="restartBtn">
+
+            🔄 Play Again
+
+        </button>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+
